@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run BookLoop in Browser (Edge)",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}/client/src",
+      "preLaunchTask": "Run BookLoop (Server + Client)"
+    },
+    {
+      "name": "Run BookLoop in Browser (Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}/client/src",
+      "preLaunchTask": "Run BookLoop (Server + Client)"
+    }
+  ]
+}
